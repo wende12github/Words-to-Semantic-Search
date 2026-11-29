@@ -1,0 +1,13 @@
+System,Category,Queries,Hit Rate@3 (%),MRR@3
+TF-IDF,exact_keyword,3,100.0,1.0
+TF-IDF,semantic_paraphrase,4,0.0,0.0
+TF-IDF,terminology_ambiguous,3,66.7,0.6667
+Semantic,exact_keyword,3,100.0,1.0
+Semantic,semantic_paraphrase,4,100.0,1.0
+Semantic,terminology_ambiguous,3,33.3,0.3333
+Hybrid-RRF,exact_keyword,3,100.0,1.0
+Hybrid-RRF,semantic_paraphrase,4,50.0,0.1667
+Hybrid-RRF,terminology_ambiguous,3,100.0,0.8333
+Hybrid-Linear,exact_keyword,3,100.0,1.0
+Hybrid-Linear,semantic_paraphrase,4,50.0,0.1667
+Hybrid-Linear,terminology_ambiguous,3,100.0,0.7778

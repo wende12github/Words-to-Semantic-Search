@@ -1,0 +1,5 @@
+System,Hit Rate@3 (%),MRR@3,Avg Latency (ms)
+TF-IDF,50.0,0.5,1.09
+Semantic,80.0,0.8,12.14
+Hybrid-RRF,80.0,0.6167,10.56
+Hybrid-Linear,80.0,0.6,10.4

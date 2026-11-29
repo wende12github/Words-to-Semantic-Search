@@ -1,0 +1,1482 @@
+[
+  {
+    "query_id": "q_01",
+    "query": "Cancers that initially benefit from epidermal growth factor receptor targeted therapies later become refractory through several mechanisms.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_23"
+    ],
+    "system": "TF-IDF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_23",
+        "score": 0.3986431399633188,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_24",
+        "score": 0.07162236446302808,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_15",
+        "score": 0.0661302688356692,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.05594666774764916,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_17",
+        "score": 0.055927713620835706,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 1.769
+  },
+  {
+    "query_id": "q_02",
+    "query": "In breast cancer, the loss of myoepithelial cells promotes the transition of ductal carcinoma in situ to invasive carcinoma.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_18"
+    ],
+    "system": "TF-IDF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_18",
+        "score": 0.5548805313644595,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_24",
+        "score": 0.08152761126931997,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_03",
+        "score": 0.07858193540065228,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_22",
+        "score": 0.07606458577299993,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.07192212399190333,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 0.986
+  },
+  {
+    "query_id": "q_03",
+    "query": "Induction of urokinase receptor signaling in podocytes causes foot process effacement and proteinuria.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_16"
+    ],
+    "system": "TF-IDF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_16",
+        "score": 0.4748227649892536,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_09",
+        "score": 0.05611509215119294,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_17",
+        "score": 0.042968118162803416,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_29",
+        "score": 0.039457373466495894,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_26",
+        "score": 0.03240163617325493,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 1.393
+  },
+  {
+    "query_id": "q_04",
+    "query": "0-dimensional biomaterials lack inductive properties.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_27"
+    ],
+    "system": "TF-IDF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_02",
+        "score": 0.1469852399504874,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_22",
+        "score": 0.09427201353269948,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_03",
+        "score": 0.0,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.0,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.0,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 1.056
+  },
+  {
+    "query_id": "q_05",
+    "query": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_07"
+    ],
+    "system": "TF-IDF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_24",
+        "score": 0.12566288416350269,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_30",
+        "score": 0.08691638129672963,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.07553024316678691,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_11",
+        "score": 0.06609610914992112,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_28",
+        "score": 0.03033016696673207,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 0.916
+  },
+  {
+    "query_id": "q_06",
+    "query": "PPAR-RXRs are inhibited by PPAR ligands.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_02"
+    ],
+    "system": "TF-IDF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_18",
+        "score": 0.11814376455689266,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_15",
+        "score": 0.09044931942864096,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_03",
+        "score": 0.0,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.0,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.0,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 0.962
+  },
+  {
+    "query_id": "q_07",
+    "query": "ScPif1p has higher binding ability to G-rich ssDNA than to non-G-rich ssDNA.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_06"
+    ],
+    "system": "TF-IDF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_05",
+        "score": 0.06974024165445795,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_02",
+        "score": 0.061899352261364005,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_04",
+        "score": 0.05954536805520237,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_03",
+        "score": 0.05096893668430413,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_17",
+        "score": 0.048610625316761864,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 1.058
+  },
+  {
+    "query_id": "q_08",
+    "query": "Bacteriophagaes MS2 and Qβ are members of the Leviviridae.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_10"
+    ],
+    "system": "TF-IDF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_10",
+        "score": 0.18888817897396112,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.0,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_03",
+        "score": 0.0,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_02",
+        "score": 0.0,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.0,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 1.003
+  },
+  {
+    "query_id": "q_09",
+    "query": "Decrease of p62 in prostate tumor stroma results in defective autophagy.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_04"
+    ],
+    "system": "TF-IDF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_04",
+        "score": 0.13258173413283075,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.07828624906039883,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_28",
+        "score": 0.07354987942826012,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.07107158117572757,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_08",
+        "score": 0.03684816857827324,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 0.909
+  },
+  {
+    "query_id": "q_10",
+    "query": "Pro-inflammatory cytokines are up repressed during tumor development.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_14"
+    ],
+    "system": "TF-IDF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_01",
+        "score": 0.2277931393992843,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_15",
+        "score": 0.09264415714365097,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_16",
+        "score": 0.07203794219919232,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_14",
+        "score": 0.06734429951966611,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_21",
+        "score": 0.049185387763285085,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 0.845
+  },
+  {
+    "query_id": "q_01",
+    "query": "Cancers that initially benefit from epidermal growth factor receptor targeted therapies later become refractory through several mechanisms.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_23"
+    ],
+    "system": "Semantic",
+    "top_k_results": [
+      {
+        "doc_id": "doc_23",
+        "score": 0.6429984674137725,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.4604390925042957,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_03",
+        "score": 0.44003677370305644,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_21",
+        "score": 0.4317456756975145,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_12",
+        "score": 0.4195946968542754,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 18.561
+  },
+  {
+    "query_id": "q_02",
+    "query": "In breast cancer, the loss of myoepithelial cells promotes the transition of ductal carcinoma in situ to invasive carcinoma.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_18"
+    ],
+    "system": "Semantic",
+    "top_k_results": [
+      {
+        "doc_id": "doc_18",
+        "score": 0.78147937832964,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_24",
+        "score": 0.43338837683993964,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.399331219805591,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.39350933084321693,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_22",
+        "score": 0.35174056056139447,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 12.914
+  },
+  {
+    "query_id": "q_03",
+    "query": "Induction of urokinase receptor signaling in podocytes causes foot process effacement and proteinuria.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_16"
+    ],
+    "system": "Semantic",
+    "top_k_results": [
+      {
+        "doc_id": "doc_16",
+        "score": 0.7485706557312579,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_19",
+        "score": 0.26877745175088347,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.25479576450567737,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.20354559189581528,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_29",
+        "score": 0.1953518161962697,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 11.922
+  },
+  {
+    "query_id": "q_04",
+    "query": "0-dimensional biomaterials lack inductive properties.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_27"
+    ],
+    "system": "Semantic",
+    "top_k_results": [
+      {
+        "doc_id": "doc_27",
+        "score": 0.2868782749200986,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_22",
+        "score": 0.19708841122574605,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_10",
+        "score": 0.15158635319858993,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_23",
+        "score": 0.1420871710014769,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.1359905875240723,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 11.209
+  },
+  {
+    "query_id": "q_05",
+    "query": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_07"
+    ],
+    "system": "Semantic",
+    "top_k_results": [
+      {
+        "doc_id": "doc_07",
+        "score": 0.45636885737152133,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_08",
+        "score": 0.2648981052650643,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_12",
+        "score": 0.24627559568092602,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_26",
+        "score": 0.24219702136724283,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.2243597565910665,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 14.451
+  },
+  {
+    "query_id": "q_06",
+    "query": "PPAR-RXRs are inhibited by PPAR ligands.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_02"
+    ],
+    "system": "Semantic",
+    "top_k_results": [
+      {
+        "doc_id": "doc_02",
+        "score": 0.43836062050035063,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_16",
+        "score": 0.30299757224920665,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_23",
+        "score": 0.3015158587977693,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_26",
+        "score": 0.24008710919819276,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_08",
+        "score": 0.23604229636877094,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 9.905
+  },
+  {
+    "query_id": "q_07",
+    "query": "ScPif1p has higher binding ability to G-rich ssDNA than to non-G-rich ssDNA.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_06"
+    ],
+    "system": "Semantic",
+    "top_k_results": [
+      {
+        "doc_id": "doc_06",
+        "score": 0.38358175138090583,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_15",
+        "score": 0.34812844045396196,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_02",
+        "score": 0.328496800024143,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.309242091061327,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_20",
+        "score": 0.3086367171965623,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 11.205
+  },
+  {
+    "query_id": "q_08",
+    "query": "Bacteriophagaes MS2 and Qβ are members of the Leviviridae.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_10"
+    ],
+    "system": "Semantic",
+    "top_k_results": [
+      {
+        "doc_id": "doc_10",
+        "score": 0.4725328372071206,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_07",
+        "score": 0.17382944152422786,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_29",
+        "score": 0.1599119732040483,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_06",
+        "score": 0.12546604759223365,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_19",
+        "score": 0.10108281751569731,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 11.004
+  },
+  {
+    "query_id": "q_09",
+    "query": "Decrease of p62 in prostate tumor stroma results in defective autophagy.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_04"
+    ],
+    "system": "Semantic",
+    "top_k_results": [
+      {
+        "doc_id": "doc_14",
+        "score": 0.34461596586163035,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_26",
+        "score": 0.3217941069867041,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_13",
+        "score": 0.3185494903321298,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.31600971305721565,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_04",
+        "score": 0.29087073991149687,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 9.792
+  },
+  {
+    "query_id": "q_10",
+    "query": "Pro-inflammatory cytokines are up repressed during tumor development.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_14"
+    ],
+    "system": "Semantic",
+    "top_k_results": [
+      {
+        "doc_id": "doc_08",
+        "score": 0.5327644537534588,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_09",
+        "score": 0.46611309070875373,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.45795670734973937,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_14",
+        "score": 0.42078419896941915,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.4152645451868578,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.389
+  },
+  {
+    "query_id": "q_01",
+    "query": "Cancers that initially benefit from epidermal growth factor receptor targeted therapies later become refractory through several mechanisms.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_23"
+    ],
+    "system": "Hybrid-RRF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_23",
+        "score": 0.032787,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.031281,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_24",
+        "score": 0.030622,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.03055,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_21",
+        "score": 0.030331,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.936
+  },
+  {
+    "query_id": "q_02",
+    "query": "In breast cancer, the loss of myoepithelial cells promotes the transition of ductal carcinoma in situ to invasive carcinoma.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_18"
+    ],
+    "system": "Hybrid-RRF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_18",
+        "score": 0.032787,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_24",
+        "score": 0.032258,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.03101,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_22",
+        "score": 0.03101,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_09",
+        "score": 0.030077,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 11.979
+  },
+  {
+    "query_id": "q_03",
+    "query": "Induction of urokinase receptor signaling in podocytes causes foot process effacement and proteinuria.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_16"
+    ],
+    "system": "Hybrid-RRF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_16",
+        "score": 0.032787,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_29",
+        "score": 0.03101,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_04",
+        "score": 0.030303,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_19",
+        "score": 0.030214,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.030159,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.759
+  },
+  {
+    "query_id": "q_04",
+    "query": "0-dimensional biomaterials lack inductive properties.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_27"
+    ],
+    "system": "Hybrid-RRF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_22",
+        "score": 0.032258,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_02",
+        "score": 0.030478,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_27",
+        "score": 0.016393,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_10",
+        "score": 0.015873,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_23",
+        "score": 0.015625,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 9.537
+  },
+  {
+    "query_id": "q_05",
+    "query": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_07"
+    ],
+    "system": "Hybrid-RRF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_05",
+        "score": 0.030366,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_15",
+        "score": 0.030303,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_12",
+        "score": 0.030159,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_26",
+        "score": 0.030118,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_16",
+        "score": 0.029631,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 11.811
+  },
+  {
+    "query_id": "q_06",
+    "query": "PPAR-RXRs are inhibited by PPAR ligands.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_02"
+    ],
+    "system": "Hybrid-RRF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_15",
+        "score": 0.030835,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_18",
+        "score": 0.028298,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_02",
+        "score": 0.016393,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_16",
+        "score": 0.016129,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_23",
+        "score": 0.015873,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.129
+  },
+  {
+    "query_id": "q_07",
+    "query": "ScPif1p has higher binding ability to G-rich ssDNA than to non-G-rich ssDNA.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_06"
+    ],
+    "system": "Hybrid-RRF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_02",
+        "score": 0.032002,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_04",
+        "score": 0.030798,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.029052,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_17",
+        "score": 0.028898,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_10",
+        "score": 0.028814,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.828
+  },
+  {
+    "query_id": "q_08",
+    "query": "Bacteriophagaes MS2 and Qβ are members of the Leviviridae.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_10"
+    ],
+    "system": "Hybrid-RRF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_10",
+        "score": 0.032787,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_07",
+        "score": 0.016129,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_29",
+        "score": 0.015873,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_06",
+        "score": 0.015625,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_19",
+        "score": 0.015385,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.089
+  },
+  {
+    "query_id": "q_09",
+    "query": "Decrease of p62 in prostate tumor stroma results in defective autophagy.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_04"
+    ],
+    "system": "Hybrid-RRF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_04",
+        "score": 0.031778,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_14",
+        "score": 0.031319,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.03125,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_28",
+        "score": 0.030366,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.030214,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.001
+  },
+  {
+    "query_id": "q_10",
+    "query": "Pro-inflammatory cytokines are up repressed during tumor development.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_14"
+    ],
+    "system": "Hybrid-RRF",
+    "top_k_results": [
+      {
+        "doc_id": "doc_01",
+        "score": 0.032266,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_14",
+        "score": 0.03125,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_08",
+        "score": 0.030679,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_21",
+        "score": 0.030536,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.029236,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 9.58
+  },
+  {
+    "query_id": "q_01",
+    "query": "Cancers that initially benefit from epidermal growth factor receptor targeted therapies later become refractory through several mechanisms.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_23"
+    ],
+    "system": "Hybrid-Linear",
+    "top_k_results": [
+      {
+        "doc_id": "doc_23",
+        "score": 1.0,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.419457,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_21",
+        "score": 0.388826,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_03",
+        "score": 0.361011,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_24",
+        "score": 0.36011,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.576
+  },
+  {
+    "query_id": "q_02",
+    "query": "In breast cancer, the loss of myoepithelial cells promotes the transition of ductal carcinoma in situ to invasive carcinoma.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_18"
+    ],
+    "system": "Hybrid-Linear",
+    "top_k_results": [
+      {
+        "doc_id": "doc_18",
+        "score": 1.0,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_24",
+        "score": 0.334314,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.29826,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_22",
+        "score": 0.273296,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.270331,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 11.063
+  },
+  {
+    "query_id": "q_03",
+    "query": "Induction of urokinase receptor signaling in podocytes causes foot process effacement and proteinuria.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_16"
+    ],
+    "system": "Hybrid-Linear",
+    "top_k_results": [
+      {
+        "doc_id": "doc_16",
+        "score": 1.0,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_19",
+        "score": 0.206655,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.203705,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_29",
+        "score": 0.185387,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_04",
+        "score": 0.161514,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.464
+  },
+  {
+    "query_id": "q_04",
+    "query": "0-dimensional biomaterials lack inductive properties.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_27"
+    ],
+    "system": "Hybrid-Linear",
+    "top_k_results": [
+      {
+        "doc_id": "doc_02",
+        "score": 0.709749,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_22",
+        "score": 0.682166,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_27",
+        "score": 0.5,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_10",
+        "score": 0.291285,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_23",
+        "score": 0.27663,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 9.132
+  },
+  {
+    "query_id": "q_05",
+    "query": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_07"
+    ],
+    "system": "Hybrid-Linear",
+    "top_k_results": [
+      {
+        "doc_id": "doc_24",
+        "score": 0.596728,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.529587,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_30",
+        "score": 0.521017,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_07",
+        "score": 0.5,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_11",
+        "score": 0.427796,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 11.728
+  },
+  {
+    "query_id": "q_06",
+    "query": "PPAR-RXRs are inhibited by PPAR ligands.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_02"
+    ],
+    "system": "Hybrid-Linear",
+    "top_k_results": [
+      {
+        "doc_id": "doc_15",
+        "score": 0.621099,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_18",
+        "score": 0.572279,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_02",
+        "score": 0.5,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_16",
+        "score": 0.330822,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_23",
+        "score": 0.32897,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 9.952
+  },
+  {
+    "query_id": "q_07",
+    "query": "ScPif1p has higher binding ability to G-rich ssDNA than to non-G-rich ssDNA.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_06"
+    ],
+    "system": "Hybrid-Linear",
+    "top_k_results": [
+      {
+        "doc_id": "doc_02",
+        "score": 0.85456,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_04",
+        "score": 0.732761,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_05",
+        "score": 0.69745,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_17",
+        "score": 0.567007,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_03",
+        "score": 0.509861,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 11.088
+  },
+  {
+    "query_id": "q_08",
+    "query": "Bacteriophagaes MS2 and Qβ are members of the Leviviridae.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_10"
+    ],
+    "system": "Hybrid-Linear",
+    "top_k_results": [
+      {
+        "doc_id": "doc_10",
+        "score": 1.0,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_07",
+        "score": 0.208587,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_29",
+        "score": 0.195009,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_06",
+        "score": 0.161404,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_19",
+        "score": 0.137616,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.324
+  },
+  {
+    "query_id": "q_09",
+    "query": "Decrease of p62 in prostate tumor stroma results in defective autophagy.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_04"
+    ],
+    "system": "Hybrid-Linear",
+    "top_k_results": [
+      {
+        "doc_id": "doc_04",
+        "score": 0.908567,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_25",
+        "score": 0.719364,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_01",
+        "score": 0.634178,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_28",
+        "score": 0.627496,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_14",
+        "score": 0.607994,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 10.03
+  },
+  {
+    "query_id": "q_10",
+    "query": "Pro-inflammatory cytokines are up repressed during tumor development.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_14"
+    ],
+    "system": "Hybrid-Linear",
+    "top_k_results": [
+      {
+        "doc_id": "doc_01",
+        "score": 0.930389,
+        "rank": 1
+      },
+      {
+        "doc_id": "doc_08",
+        "score": 0.591064,
+        "rank": 2
+      },
+      {
+        "doc_id": "doc_14",
+        "score": 0.543618,
+        "rank": 3
+      },
+      {
+        "doc_id": "doc_21",
+        "score": 0.496347,
+        "rank": 4
+      },
+      {
+        "doc_id": "doc_15",
+        "score": 0.485155,
+        "rank": 5
+      }
+    ],
+    "latency_ms": 9.616
+  }
+]
