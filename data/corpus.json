@@ -1,0 +1,212 @@
+[
+  {
+    "doc_id": "doc_01",
+    "scifact_id": "2734421",
+    "title": "The tumor necrosis factor family receptors RANK and CD40 cooperatively establish the thymic medullary microenvironment and self-tolerance.",
+    "text": "Medullary thymic epithelial cells (mTECs) establish T cell self-tolerance through the expression of autoimmune regulator (Aire) and peripheral tissue-specific self-antigens. However, signals underlying mTEC development remain largely unclear. Here, we demonstrate crucial regulation of mTEC development by receptor activator of NF-kappaB (RANK) and CD40 signals. Whereas only RANK signaling was essential for mTEC development during embryogenesis, in postnatal mice, cooperation between CD40 and RANK signals was required for mTEC development to successfully establish the medullary microenvironment. Ligation of RANK or CD40 on fetal thymic stroma in vitro induced mTEC development in a tumor necrosis factor-associated factor 6 (TRAF6)-, NF-kappaB inducing kinase (NIK)-, and IkappaB kinase beta (IKKbeta)-dependent manner. These results show that developmental-stage-dependent cooperation between RANK and CD40 promotes mTEC development, thereby establishing self-tolerance.",
+    "word_count": 124
+  },
+  {
+    "doc_id": "doc_02",
+    "scifact_id": "3203590",
+    "title": "Unique response pathways are established by allosteric interactions among nuclear hormone receptors",
+    "text": "Heterodimerization is a common paradigm among eukaryotic transcription factors. The 9-cis retinoic acid receptor (RXR) serves as a common heterodimerization partner for several nuclear receptors, including the thyroid hormone receptor (T3R) and retinoic acid receptor (RAR). This raises the question as to whether these complexes possess dual hormonal responsiveness. We devised a strategy to examine the transcriptional properties of each receptor individually or when tethered to a heterodimeric partner. We find that the intrinsic binding properties of RXR are masked in T3R-RXR and RAR-RXR heterodimers. In contrast, RXR is active as a non-DNA-binding cofactor with the NGFI-B/Nurr1 orphan receptors. Heterodimerization of RXR with constitutively active NGFI-B/Nurr1 creates a novel hormone-dependent complex. These findings suggest that allosteric interactions among heterodimers create complexes with unique properties. We suggest that allostery is a critical feature underlying the generation of diversity in hormone response networks.",
+    "word_count": 141
+  },
+  {
+    "doc_id": "doc_03",
+    "scifact_id": "3684342",
+    "title": "LIN28B enhanced tumorigenesis in an autochthonous KRASG12V-driven lung carcinoma mouse model",
+    "text": "LIN28B is a RNA-binding protein regulating predominantly let-7 microRNAs with essential functions in inflammation, wound healing, embryonic stem cells, and cancer. LIN28B expression is associated with tumor initiation, progression, resistance, and poor outcome in several solid cancers, including lung cancer. However, the functional role of LIN28B, especially in non-small cell lung adenocarcinomas, remains elusive. Here, we investigated the effects of LIN28B expression on lung tumorigenesis using LIN28B transgenic overexpression in an autochthonous KRASG12V-driven mouse model. We found that LIN28B overexpression significantly increased the number of CD44+/CD326+ tumor cells, upregulated VEGF-A and miR-21 and promoted tumor angiogenesis and epithelial-to-mesenchymal transition (EMT) accompanied by enhanced AKT phosphorylation and nuclear translocation of c-MYC. Moreover, LIN28B accelerated tumor initiation and enhanced proliferation which led to a shortened overall survival. In addition, we analyzed lung adenocarcinomas of the Cancer Genome Atlas (TCGA) and found LIN28B expression in 24% of KRAS-mutated cases, which underscore the relevance of our model.",
+    "word_count": 153
+  },
+  {
+    "doc_id": "doc_04",
+    "scifact_id": "3701541",
+    "title": "p62/SQSTM1 by Binding to Vitamin D Receptor Inhibits Hepatic Stellate Cell Activity, Fibrosis, and Liver Cancer.",
+    "text": "Hepatic stellate cells (HSCs) play critical roles in liver fibrosis and hepatocellular carcinoma (HCC). Vitamin D receptor (VDR) activation in HSCs inhibits liver inflammation and fibrosis. We found that p62/SQSTM1, a protein upregulated in liver parenchymal cells but downregulated in HCC-associated HSCs, negatively controls HSC activation. Total body or HSC-specific p62 ablation potentiates HSCs and enhances inflammation, fibrosis, and HCC progression. p62 directly interacts with VDR and RXR promoting their heterodimerization, which is critical for VDR:RXR target gene recruitment. Loss of p62 in HSCs impairs the repression of fibrosis and inflammation by VDR agonists. This demonstrates that p62 is a negative regulator of liver inflammation and fibrosis through its ability to promote VDR signaling in HSCs, whose activation supports HCC.",
+    "word_count": 120
+  },
+  {
+    "doc_id": "doc_05",
+    "scifact_id": "4422868",
+    "title": "Crypt stem cells as the cells-of-origin of intestinal cancer",
+    "text": "Intestinal cancer is initiated by Wnt-pathway-activating mutations in genes such as adenomatous polyposis coli (APC). As in most cancers, the cell of origin has remained elusive. In a previously established Lgr5 (leucine-rich-repeat containing G-protein-coupled receptor 5) knockin mouse model, a tamoxifen-inducible Cre recombinase is expressed in long-lived intestinal stem cells. Here we show that deletion of Apc in these stem cells leads to their transformation within days. Transformed stem cells remain located at crypt bottoms, while fuelling a growing microadenoma. These microadenomas show unimpeded growth and develop into macroscopic adenomas within 3-5weeks. The distribution of Lgr5+ cells within stem-cell-derived adenomas indicates that a stem cell/progenitor cell hierarchy is maintained in early neoplastic lesions. When Apc is deleted in short-lived transit-amplifying cells using a different cre mouse, the growth of the induced microadenomas rapidly stalls. Even after 30weeks, large adenomas are very rare in these mice. We conclude that stem-cell-specific loss of Apc results in progressively growing neoplasia.",
+    "word_count": 157
+  },
+  {
+    "doc_id": "doc_06",
+    "scifact_id": "4429668",
+    "title": "Pif1 family helicases suppress genome instability at G-quadruplex motifs",
+    "text": "The Saccharomyces cerevisiae Pif1 helicase is the prototypical member of the Pif1 DNA helicase family, which is conserved from bacteria to humans. Here we show that exceptionally potent G-quadruplex unwinding is conserved among Pif1 helicases. Moreover, Pif1 helicases from organisms separated by more than 3 billion years of evolution suppressed DNA damage at G-quadruplex motifs in yeast. The G-quadruplex-induced damage generated in the absence of Pif1 helicases led to new genetic and epigenetic changes. Furthermore, when expressed in yeast, human PIF1 suppressed both G-quadruplex-associated DNA damage and telomere lengthening.",
+    "word_count": 89
+  },
+  {
+    "doc_id": "doc_07",
+    "scifact_id": "5289038",
+    "title": "Partitioning regulatory mechanisms of within-host malaria dynamics using the effective propagation number.",
+    "text": "Immune clearance and resource limitation (via red blood cell depletion) shape the peaks and troughs of malaria parasitemia, which in turn affect disease severity and transmission. Quantitatively partitioning the relative roles of these effects through time is challenging. Using data from rodent malaria, we estimated the effective propagation number, which reflects the relative importance of contrasting within-host control mechanisms through time and is sensitive to the inoculating parasite dose. Our analysis showed that the capacity of innate responses to restrict initial parasite growth saturates with parasite dose and that experimentally enhanced innate immunity can affect parasite density indirectly via resource depletion. Such a statistical approach offers a tool to improve targeting of drugs or vaccines for human therapy by revealing the dynamics and interactions of within-host regulatory mechanisms.",
+    "word_count": 128
+  },
+  {
+    "doc_id": "doc_08",
+    "scifact_id": "5386514",
+    "title": "Activation of the NLRP3 inflammasome in dendritic cells induces IL-1β–dependent adaptive immunity against tumors",
+    "text": "The therapeutic efficacy of anticancer chemotherapies may depend on dendritic cells (DCs), which present antigens from dying cancer cells to prime tumor-specific interferon-γ (IFN-γ)–producing T lymphocytes. Here we show that dying tumor cells release ATP, which then acts on P2X7 purinergic receptors from DCs and triggers the NOD-like receptor family, pyrin domain containing-3 protein (NLRP3)-dependent caspase-1 activation complex ('inflammasome'), allowing for the secretion of interleukin-1β (IL-1β). The priming of IFN-γ–producing CD8+ T cells by dying tumor cells fails in the absence of a functional IL-1 receptor 1 and in Nlpr3-deficient (Nlrp3−/−) or caspase-1–deficient (Casp-1−/−) mice unless exogenous IL-1β is provided. Accordingly, anticancer chemotherapy turned out to be inefficient against tumors established in purinergic receptor P2rx7−/− or Nlrp3−/− or Casp1−/− hosts. Anthracycline-treated individuals with breast cancer carrying a loss-of-function allele of P2RX7 developed metastatic disease more rapidly than individuals bearing the normal allele. These results indicate that the NLRP3 inflammasome links the innate and adaptive immune responses against dying tumor cells.",
+    "word_count": 160
+  },
+  {
+    "doc_id": "doc_09",
+    "scifact_id": "5500086",
+    "title": "Cancer cell–autonomous contribution of type I interferon signaling to the efficacy of chemotherapy",
+    "text": "Some of the anti-neoplastic effects of anthracyclines in mice originate from the induction of innate and T cell–mediated anticancer immune responses. Here we demonstrate that anthracyclines stimulate the rapid production of type I interferons (IFNs) by malignant cells after activation of the endosomal pattern recognition receptor Toll-like receptor 3 (TLR3). By binding to IFN-α and IFN-β receptors (IFNARs) on neoplastic cells, type I IFNs trigger autocrine and paracrine circuitries that result in the release of chemokine (C-X-C motif) ligand 10 (CXCL10). Tumors lacking Tlr3 or Ifnar failed to respond to chemotherapy unless type I IFN or Cxcl10, respectively, was artificially supplied. Moreover, a type I IFN–related signature predicted clinical responses to anthracycline-based chemotherapy in several independent cohorts of patients with breast carcinoma characterized by poor prognosis. Our data suggest that anthracycline-mediated immune responses mimic those induced by viral pathogens. We surmise that such 'viral mimicry' constitutes a hallmark of successful chemotherapy.",
+    "word_count": 151
+  },
+  {
+    "doc_id": "doc_10",
+    "scifact_id": "6903077",
+    "title": "Asymmetric cryo-EM reconstruction of phage MS2 reveals genome structure in situ",
+    "text": "In single-stranded ribonucleic acid (RNA) viruses, virus capsid assembly and genome packaging are intertwined processes. Using cryo-electron microscopy and single particle analysis we determined the asymmetric virion structure of bacteriophage MS2, which includes 178 copies of the coat protein, a single copy of the A-protein and the RNA genome. This reveals that in situ, the viral RNA genome can adopt a defined conformation. The RNA forms a branched network of stem-loops that almost all allocate near the capsid inner surface, while predominantly binding to coat protein dimers that are located in one-half of the capsid. This suggests that genomic RNA is highly involved in genome packaging and virion assembly.",
+    "word_count": 109
+  },
+  {
+    "doc_id": "doc_11",
+    "scifact_id": "12152977",
+    "title": "SWI/SNF-Brg1 regulates self-renewal and occupies core pluripotency-related genes in embryonic stem cells.",
+    "text": "The SWI/SNF-Brg1 chromatin remodeling protein plays critical roles in cell-cycle control and differentiation through regulation of gene expression. Loss of Brg1 in mice results in early embryonic lethality, and recent studies have implicated a role for Brg1 in somatic stem cell self-renewal and differentiation. However, little is known about Brg1 function in preimplantation embryos and embryonic stem (ES) cells. Here we report that Brg1 is required for ES cell self-renewal and pluripotency. RNA interference-mediated knockdown of Brg1 in blastocysts caused aberrant expression of Oct4 and Nanog. In ES cells, knockdown of Brg1 resulted in phenotypic changes indicative of differentiation, downregulation of self-renewal and pluripotency genes (e.g., Oct4, Sox2, Sall4, Rest), and upregulation of differentiation genes. Using genome-wide promoter analysis (chromatin immunoprecipitation) we found that Brg1 occupied the promoters of key pluripotency-related genes, including Oct4, Sox2, Nanog, Sall4, Rest, and Polycomb group (PcG) proteins. Moreover, Brg1 co-occupied a subset of Oct4, Sox2, Nanog, and PcG protein target genes. These results demonstrate an important role for Brg1 in regulating self-renewal and pluripotency in ES cells.",
+    "word_count": 173
+  },
+  {
+    "doc_id": "doc_12",
+    "scifact_id": "12641252",
+    "title": "Calreticulin exposure dictates the immunogenicity of cancer cell death",
+    "text": "Anthracyclin-treated tumor cells are particularly effective in eliciting an anticancer immune response, whereas other DNA-damaging agents such as etoposide and mitomycin C do not induce immunogenic cell death. Here we show that anthracyclins induce the rapid, preapoptotic translocation of calreticulin (CRT) to the cell surface. Blockade or knockdown of CRT suppressed the phagocytosis of anthracyclin-treated tumor cells by dendritic cells and abolished their immunogenicity in mice. The anthracyclin-induced CRT translocation was mimicked by inhibition of the protein phosphatase 1/GADD34 complex. Administration of recombinant CRT or inhibitors of protein phosphatase 1/GADD34 restored the immunogenicity of cell death elicited by etoposide and mitomycin C, and enhanced their antitumor effects in vivo. These data identify CRT as a key feature determining anticancer immune responses and delineate a possible strategy for immunogenic chemotherapy.",
+    "word_count": 129
+  },
+  {
+    "doc_id": "doc_13",
+    "scifact_id": "12887068",
+    "title": "Use of human embryonic stem cells to model pediatric gliomas with H3.3K27M histone mutation",
+    "text": "Over 70% of diffuse intrinsic pediatric gliomas, an aggressive brainstem tumor, harbor heterozygous mutations that create a K27M amino acid substitution (methionine replaces lysine 27) in the tail of histone H3.3. The role of the H3.3K27M mutation in tumorigenesis is not fully understood. Here, we use a human embryonic stem cell system to model this tumor. We show that H3.3K27M expression synergizes with p53 loss and PDGFRA activation in neural progenitor cells derived from human embryonic stem cells, resulting in neoplastic transformation. Genome-wide analyses indicate a resetting of the transformed precursors to a developmentally more primitive stem cell state, with evidence of major modifications of histone marks at several master regulator genes. Drug screening assays identified a compound targeting the protein menin as an inhibitor of tumor cell growth in vitro and in mice.",
+    "word_count": 134
+  },
+  {
+    "doc_id": "doc_14",
+    "scifact_id": "14075252",
+    "title": "Paraneoplastic thrombocytosis: the secrets of tumor self-promotion.",
+    "text": "Paraneoplastic thrombocytosis is associated with many solid tumors and often correlates with reduced survival. Recent studies suggest that a pathogenic feed back loop may be operative between platelets and tumor cells, with reciprocal interactions between tumor growth/metastasis and thrombocytosis/platelet activation. Specific molecular pathways have been identified in which tumors can stimulate platelet production and activation; activated platelets can, in turn, promote tumor growth and metastasis. Taken together, these findings provide exciting new potential targets for therapeutic intervention.",
+    "word_count": 77
+  },
+  {
+    "doc_id": "doc_15",
+    "scifact_id": "14332945",
+    "title": "Mammalian RAD52 Functions in Break-Induced Replication Repair of Collapsed DNA Replication Forks",
+    "text": "Human cancers are characterized by the presence of oncogene-induced DNA replication stress (DRS), making them dependent on repair pathways such as break-induced replication (BIR) for damaged DNA replication forks. To better understand BIR, we performed a targeted siRNA screen for genes whose depletion inhibited G1 to S phase progression when oncogenic cyclin E was overexpressed. RAD52, a gene dispensable for normal development in mice, was among the top hits. In cells in which fork collapse was induced by oncogenes or chemicals, the Rad52 protein localized to DRS foci. Depletion of Rad52 by siRNA or knockout of the gene by CRISPR/Cas9 compromised restart of collapsed forks and led to DNA damage in cells experiencing DRS. Furthermore, in cancer-prone, heterozygous APC mutant mice, homozygous deletion of the Rad52 gene suppressed tumor growth and prolonged lifespan. We therefore propose that mammalian RAD52 facilitates repair of collapsed DNA replication forks in cancer cells.",
+    "word_count": 149
+  },
+  {
+    "doc_id": "doc_16",
+    "scifact_id": "16355392",
+    "title": "Modification of kidney barrier function by the urokinase receptor",
+    "text": "Podocyte dysfunction, represented by foot process effacement and proteinuria, is often the starting point for progressive kidney disease. Therapies aimed at the cellular level of the disease are currently not available. Here we show that induction of urokinase receptor (uPAR) signaling in podocytes leads to foot process effacement and urinary protein loss via a mechanism that includes lipid-dependent activation of αvβ3 integrin. Mice lacking uPAR (Plaur−/−) are protected from lipopolysaccharide (LPS)-mediated proteinuria but develop disease after expression of a constitutively active β3 integrin. Gene transfer studies reveal a prerequisite for uPAR expression in podocytes, but not in endothelial cells, for the development of LPS-mediated proteinuria. Mechanistically, uPAR is required to activate αvβ3 integrin in podocytes, promoting cell motility and activation of the small GTPases Cdc42 and Rac1. Blockade of αvβ3 integrin reduces podocyte motility in vitro and lowers proteinuria in mice. Our findings show a physiological role for uPAR signaling in the regulation of kidney permeability.",
+    "word_count": 156
+  },
+  {
+    "doc_id": "doc_17",
+    "scifact_id": "16691520",
+    "title": "Genome-wide analysis of estrogen receptor binding sites",
+    "text": "The estrogen receptor is the master transcriptional regulator of breast cancer phenotype and the archetype of a molecular therapeutic target. We mapped all estrogen receptor and RNA polymerase II binding sites on a genome-wide scale, identifying the authentic cis binding sites and target genes, in breast cancer cells. Combining this unique resource with gene expression data demonstrates distinct temporal mechanisms of estrogen-mediated gene regulation, particularly in the case of estrogen-suppressed genes. Furthermore, this resource has allowed the identification of cis-regulatory sites in previously unexplored regions of the genome and the cooperating transcription factors underlying estrogen signaling in breast cancer.",
+    "word_count": 99
+  },
+  {
+    "doc_id": "doc_18",
+    "scifact_id": "20333864",
+    "title": "Regulation of in situ to invasive breast carcinoma transition.",
+    "text": "The transition of ductal carcinoma in situ (DCIS) to invasive carcinoma is a poorly understood key event in breast tumor progression. Here, we analyzed the role of myoepithelial cells and fibroblasts in the progression of in situ carcinomas using a model of human DCIS and primary breast tumors. Progression to invasion was promoted by fibroblasts and inhibited by normal myoepithelial cells. Molecular profiles of isolated luminal epithelial and myoepithelial cells identified an intricate interaction network involving TGFbeta, Hedgehog, cell adhesion, and p63 required for myoepithelial cell differentiation, the elimination of which resulted in loss of myoepithelial cells and progression to invasion.",
+    "word_count": 101
+  },
+  {
+    "doc_id": "doc_19",
+    "scifact_id": "21179714",
+    "title": "IAP regulation of metastasis.",
+    "text": "Inhibitor-of-Apoptosis (IAP) proteins contribute to tumor progression, but the requirements of this pathway are not understood. Here, we show that intermolecular cooperation between XIAP and survivin stimulates tumor cell invasion and promotes metastasis. This pathway is independent of IAP inhibition of cell death. Instead, a survivin-XIAP complex activates NF-kappaB, which in turn leads to increased fibronectin gene expression, signaling by beta1 integrins, and activation of cell motility kinases FAK and Src. Therefore, IAPs are direct metastasis genes, and their antagonists could provide antimetastatic therapies in patients with cancer.",
+    "word_count": 88
+  },
+  {
+    "doc_id": "doc_20",
+    "scifact_id": "21521236",
+    "title": "p53 induces formation of NEAT1 lncRNA-containing paraspeckles that modulate replication stress response and chemosensitivity",
+    "text": "In a search for mediators of the p53 tumor suppressor pathway, which induces pleiotropic and often antagonistic cellular responses, we identified the long noncoding RNA (lncRNA) NEAT1. NEAT1 is an essential architectural component of paraspeckle nuclear bodies, whose pathophysiological relevance remains unclear. Activation of p53, pharmacologically or by oncogene-induced replication stress, stimulated the formation of paraspeckles in mouse and human cells. Silencing Neat1 expression in mice, which prevents paraspeckle formation, sensitized preneoplastic cells to DNA-damage-induced cell death and impaired skin tumorigenesis. We provide mechanistic evidence that NEAT1 promotes ATR signaling in response to replication stress and is thereby engaged in a negative feedback loop that attenuates oncogene-dependent activation of p53. NEAT1 targeting in established human cancer cell lines induced synthetic lethality with genotoxic chemotherapeutics, including PARP inhibitors, and nongenotoxic activation of p53. This study establishes a key genetic link between NEAT1 paraspeckles, p53 biology and tumorigenesis and identifies NEAT1 as a promising target to enhance sensitivity of cancer cells to both chemotherapy and p53 reactivation therapy.",
+    "word_count": 166
+  },
+  {
+    "doc_id": "doc_21",
+    "scifact_id": "22901758",
+    "title": "Hedgehog signaling regulates brain tumor-initiating cell proliferation and portends shorter survival for patients with PTEN-coexpressing glioblastomas.",
+    "text": "The identification of brain tumor stem-like cells (BTSCs) has implicated a role of biological self-renewal mechanisms in clinical brain tumor initiation and propagation. The molecular mechanisms underlying the tumor-forming capacity of BTSCs, however, remain unknown. Here, we have generated molecular signatures of glioblastoma multiforme (GBM) using gene expression profiles of BTSCs and have identified both Sonic Hedgehog (SHH) signaling-dependent and -independent BTSCs and their respective glioblastoma surgical specimens. BTSC proliferation could be abrogated in a pathway-dependent fashion in vitro and in an intracranial tumor model in athymic mice. Both SHH-dependent and -independent brain tumor growth required phosphoinositide 3-kinase-mammalian target of rapamycin signaling. In human GBMs, the levels of SHH and PTCH1 expression were significantly higher in PTEN-expressing tumors than in PTEN-deficient tumors. In addition, we show that hyperactive SHH-GLI signaling in PTEN-coexpressing human GBM is associated with reduced survival time. Thus, distinct proliferation signaling dependence may underpin glioblastoma propagation by BTSCs. Modeling these BTSC proliferation mechanisms may provide a rationale for individualized glioblastoma treatment.",
+    "word_count": 164
+  },
+  {
+    "doc_id": "doc_22",
+    "scifact_id": "25950264",
+    "title": "A three-dimensional cell biology model of human hepatocellular carcinoma in vitro",
+    "text": "We established an in vitro 3-D model of metastatic hepatocellular carcinoma (HCC) by culturing MHCC97H cells on molecular scaffolds within a rotating wall vessel bioreactor. Morphological and biochemical analyses revealed that the 3-D HCC model mirrored many clinical pathological features of HCC in vivo, including cancer cell morphology, tissue ultrastructure, protein production and secretion, glucose metabolism, tissue-specific gene expression, and apoptosis. Xenografts into livers of nude mice resulted in tumorigenesis and distant metastasis. This 3-D HCC spheroid is a promising model for HCC tumor biology, anticancer drug screening, and for the establishment of HCC animal models.",
+    "word_count": 96
+  },
+  {
+    "doc_id": "doc_23",
+    "scifact_id": "26973393",
+    "title": "The quest to overcome resistance to EGFR-targeted therapies in cancer",
+    "text": "All patients with metastatic lung, colorectal, pancreatic or head and neck cancers who initially benefit from epidermal growth factor receptor (EGFR)-targeted therapies eventually develop resistance. An increasing understanding of the number and complexity of resistance mechanisms highlights the Herculean challenge of killing tumors that are resistant to EGFR inhibitors. Our growing knowledge of resistance pathways provides an opportunity to develop new mechanism-based inhibitors and combination therapies to prevent or overcome therapeutic resistance in tumors. We present a comprehensive review of resistance pathways to EGFR-targeted therapies in lung, colorectal and head and neck cancers and discuss therapeutic strategies that are designed to circumvent resistance.",
+    "word_count": 103
+  },
+  {
+    "doc_id": "doc_24",
+    "scifact_id": "27123743",
+    "title": "Role of birthweight in the etiology of breast cancer.",
+    "text": "Breast cancer may originate in utero. We reviewed the available evidence on the association between birthweight and the risk of breast cancer. To date, 26 research papers addressing this issue have been published. The majority of studies identified a positive link between birthweight and premenopausal, but not postmenopausal, breast cancer. The relative risk estimate for breast cancer comparing women with high birthweight to women with low birthweight combining all studies including both pre- and postmenopausal breast cancer was 1.23 (95% confidence interval 1.13-1.34). The mechanisms underlying this association likely include elevated levels of growth factors that may increase the number of susceptible stem cells in the mammary gland or initiate tumors through DNA mutations. Loss of imprinting (LOI) of growth hormone genes relevant for intrauterine growth, such as insulin-like growth factor 2 (IGF2), leads to abnormally high levels of these hormones evidenced by high birthweight. LOI of IGF2 has also been found in mammary tumor tissue. The role of environmental factors that stimulate such epigenetic regulation of gene expression remains to be elucidated.",
+    "word_count": 173
+  },
+  {
+    "doc_id": "doc_25",
+    "scifact_id": "29366489",
+    "title": "Deleted in liver cancer-1 (DLC-1): a tumor suppressor not just for liver.",
+    "text": "Deleted in liver cancer 1 (DLC-1), as its name implied, was originally isolated as a potential tumor suppressor gene often deleted in hepatocellular carcinoma. Further studies have indicated that down-expression of DLC-1 either by genomic deletion or DNA methylation is associated with a variety of cancer types including lung, breast, prostate, kidney, colon, uterus, ovary, and stomach. Re-expression of DLC-1 in cancer cells regulates the structure of actin cytoskeleton and focal adhesions and significantly inhibits cell growth, supporting its role as a tumor suppressor. This tumor suppressive function relies on DLC-1's RhoGTPase activating protein (RhoGAP) activity and steroidogenic acute regulatory (StAR)-related lipid transfer (START) domain, as well as its focal adhesion localization, which is recruited by the Src Homology 2 (SH2) domains of tensins in a phosphotyrosine-independent fashion. Therefore, the expression and subcellular localization of DLC-1 could be a useful molecular marker for cancer prognosis, whereas DLC-1 and its downstream signaling molecules might be therapeutic targets for the treatment of cancer.",
+    "word_count": 161
+  },
+  {
+    "doc_id": "doc_26",
+    "scifact_id": "31624828",
+    "title": "Control of signaling-mediated clearance of apoptotic cells by the tumor suppressor p53",
+    "text": "The inefficient clearance of dying cells can lead to abnormal immune responses, such as unresolved inflammation and autoimmune conditions. We show that tumor suppressor p53 controls signaling-mediated phagocytosis of apoptotic cells through its target, Death Domain1α (DD1α), which suggests that p53 promotes both the proapoptotic pathway and postapoptotic events. DD1α appears to function as an engulfment ligand or receptor that engages in homophilic intermolecular interaction at intercellular junctions of apoptotic cells and macrophages, unlike other typical scavenger receptors that recognize phosphatidylserine on the surface of dead cells. DD1α-deficient mice showed in vivo defects in clearing dying cells, which led to multiple organ damage indicative of immune dysfunction. p53-induced expression of DD1α thus prevents persistence of cell corpses and ensures efficient generation of precise immune responses.",
+    "word_count": 125
+  },
+  {
+    "doc_id": "doc_27",
+    "scifact_id": "31715818",
+    "title": "New opportunities: the use of nanotechnologies to manipulate and track stem cells.",
+    "text": "Nanotechnologies are emerging platforms that could be useful in measuring, understanding, and manipulating stem cells. Examples include magnetic nanoparticles and quantum dots for stem cell labeling and in vivo tracking; nanoparticles, carbon nanotubes, and polyplexes for the intracellular delivery of genes/oligonucleotides and protein/peptides; and engineered nanometer-scale scaffolds for stem cell differentiation and transplantation. This review examines the use of nanotechnologies for stem cell tracking, differentiation, and transplantation. We further discuss their utility and the potential concerns regarding their cytotoxicity.",
+    "word_count": 79
+  },
+  {
+    "doc_id": "doc_28",
+    "scifact_id": "33677323",
+    "title": "The oncogenic microRNA miR-22 targets the TET2 tumor suppressor to promote hematopoietic stem cell self-renewal and transformation.",
+    "text": "MicroRNAs are frequently deregulated in cancer. Here we show that miR-22 is upregulated in myelodysplastic syndrome (MDS) and leukemia and its aberrant expression correlates with poor survival. To explore its role in hematopoietic stem cell function and malignancy, we generated transgenic mice conditionally expressing miR-22 in the hematopoietic compartment. These mice displayed reduced levels of global 5-hydroxymethylcytosine (5-hmC) and increased hematopoietic stem cell self-renewal accompanied by defective differentiation. Conversely, miR-22 inhibition blocked proliferation in both mouse and human leukemic cells. Over time, miR-22 transgenic mice developed MDS and hematological malignancies. We also identify TET2 as a key target of miR-22 in this context. Ectopic expression of TET2 suppressed the miR-22-induced phenotypes. Downregulation of TET2 protein also correlated with poor clinical outcomes and miR-22 overexpression in MDS patients. Our results therefore identify miR-22 as a potent proto-oncogene and suggest that aberrations in the miR-22/TET2 regulatory network are common in hematopoietic malignancies.",
+    "word_count": 150
+  },
+  {
+    "doc_id": "doc_29",
+    "scifact_id": "37727521",
+    "title": "EB virus-encoded RNAs are recognized by RIG-I and activate signaling to induce type I IFN.",
+    "text": "Epstein-Barr virus (EBV)-encoded small RNAs (EBERs) are nonpolyadenylated, untranslated RNAs, exist most abundantly in latently EBV-infected cells, and are expected to show secondary structures with many short stem-loops. Retinoic acid-inducible gene I (RIG-I) is a cytosolic protein that detects viral double-stranded RNA (dsRNA) inside the cell and initiates signaling pathways leading to the induction of protective cellular genes, including type I interferons (IFNs). We investigated whether EBERs were recognized by RIG-I as dsRNA. Transfection of RIG-I plasmid induced IFNs and IFN-stimulated genes (ISGs) in EBV-positive Burkitt's lymphoma (BL) cells, but not in their EBV-negative counterparts or EBER-knockout EBV-infected BL cells. Transfection of EBER plasmid or in vitro-synthesized EBERs induced expression of type I IFNs and ISGs in RIG-I-expressing, EBV-negative BL cells, but not in RIG-I-minus counterparts. EBERs activated RIG-I's substrates, NF-kappaB and IFN regulatory factor 3, which were necessary for type I IFN activation. It was also shown that EBERs co-precipitated with RIG-I. These results indicate that EBERs are recognized by RIG-I and activate signaling to induce type I IFN in EBV-infected cells.",
+    "word_count": 173
+  },
+  {
+    "doc_id": "doc_30",
+    "scifact_id": "39758684",
+    "title": "Deregulated DNA polymerase beta induces chromosome instability and tumorigenesis.",
+    "text": "To reach the biological alterations that characterize cancer, the genome of tumor cells must acquire increased mutability resulting from a malfunction of a network of genome stability systems, e.g., cell cycle arrest, DNA repair, and high accuracy of DNA synthesis during DNA replication. Numeric chromosomal imbalance, referred to as aneuploidy, is the most prevalent genetic changes recorded among many types of solid tumors. We report here that ectopic expression in cells of DNA polymerase beta, an error-prone enzyme frequently over-regulated in human tumors, induces aneuploidy, an abnormal localization of the centrosome-associated gamma-tubulin protein during mitosis, a deficient mitotic checkpoint, and promotes tumorigenesis in nude immunodeficient mice. Thus, we find that alteration of polymerase beta expression appears to induce major genetic changes associated with a malignant phenotype.",
+    "word_count": 126
+  }
+]

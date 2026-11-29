@@ -1,0 +1,102 @@
+[
+  {
+    "query_id": "q_01",
+    "scifact_query_id": "227",
+    "query": "Cancers that initially benefit from epidermal growth factor receptor targeted therapies later become refractory through several mechanisms.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_23"
+    ],
+    "lexical_overlap_count": 10
+  },
+  {
+    "query_id": "q_02",
+    "scifact_query_id": "570",
+    "query": "In breast cancer, the loss of myoepithelial cells promotes the transition of ductal carcinoma in situ to invasive carcinoma.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_18"
+    ],
+    "lexical_overlap_count": 9
+  },
+  {
+    "query_id": "q_03",
+    "scifact_query_id": "626",
+    "query": "Induction of urokinase receptor signaling in podocytes causes foot process effacement and proteinuria.",
+    "category": "exact_keyword",
+    "relevant_doc_ids": [
+      "doc_16"
+    ],
+    "lexical_overlap_count": 9
+  },
+  {
+    "query_id": "q_04",
+    "scifact_query_id": "0",
+    "query": "0-dimensional biomaterials lack inductive properties.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_27"
+    ],
+    "lexical_overlap_count": 0
+  },
+  {
+    "query_id": "q_05",
+    "scifact_query_id": "577",
+    "query": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_07"
+    ],
+    "lexical_overlap_count": 0
+  },
+  {
+    "query_id": "q_06",
+    "scifact_query_id": "913",
+    "query": "PPAR-RXRs are inhibited by PPAR ligands.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_02"
+    ],
+    "lexical_overlap_count": 0
+  },
+  {
+    "query_id": "q_07",
+    "scifact_query_id": "1067",
+    "query": "ScPif1p has higher binding ability to G-rich ssDNA than to non-G-rich ssDNA.",
+    "category": "semantic_paraphrase",
+    "relevant_doc_ids": [
+      "doc_06"
+    ],
+    "lexical_overlap_count": 0
+  },
+  {
+    "query_id": "q_08",
+    "scifact_query_id": "161",
+    "query": "Bacteriophagaes MS2 and Qβ are members of the Leviviridae.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_10"
+    ],
+    "lexical_overlap_count": 1
+  },
+  {
+    "query_id": "q_09",
+    "scifact_query_id": "315",
+    "query": "Decrease of p62 in prostate tumor stroma results in defective autophagy.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_04"
+    ],
+    "lexical_overlap_count": 1
+  },
+  {
+    "query_id": "q_10",
+    "scifact_query_id": "978",
+    "query": "Pro-inflammatory cytokines are up repressed during tumor development.",
+    "category": "terminology_ambiguous",
+    "relevant_doc_ids": [
+      "doc_14"
+    ],
+    "lexical_overlap_count": 1
+  }
+]
