@@ -8,7 +8,7 @@
 ## 1. Dataset Description (Task 1 & Query Design)
 
 ### 1.1 Document Collection (`data/corpus.json`)
-We curated a **30-document subset** from the **BEIR SciFact** corpus (peer-reviewed biomedical titles and abstracts). Each document is indexed identically across all systems using `f"{title}. {text}"`.
+I curated a **30-document subset** from the **BEIR SciFact** corpus (peer-reviewed biomedical titles and abstracts). Each document is indexed identically across all systems using `f"{title}. {text}"`.
 
 - **Collection size:** 30 documents (`doc_01` – `doc_30`)
 - **Text length (indexed `title + text`):**
@@ -18,7 +18,7 @@ We curated a **30-document subset** from the **BEIR SciFact** corpus (peer-revie
 - **Curation design:** Rather than sampling 30 unrelated papers, `scripts/prepare_scifact.py` paired 10 anchor abstracts (linked to distinct SciFact claims) with 20 short biomedical abstracts sharing overlapping domain vocabulary (e.g., *cancer, tumor, cell, gene, expression, receptor, DNA/RNA*). This creates realistic topic-cluster distractors.
 
 ### 1.2 Test Queries & Pre-Registration (`data/queries.json`)
-We selected **10 distinct-target SciFact queries**, frozen prior to running any retrieval evaluation, stratified into the three required query categories based strictly on lexical overlap and biomedical notation:
+I selected **10 distinct-target SciFact queries**, frozen prior to running any retrieval evaluation, stratified into the three required query categories based strictly on lexical overlap and biomedical notation:
 
 | Category | Count | Selection Criterion | Example Query |
 | :--- | :---: | :--- | :--- |
@@ -108,7 +108,7 @@ We selected **10 distinct-target SciFact queries**, frozen prior to running any 
 ## 5. Improvement Investigation: Hybrid Search (Task 5)
 
 ### 5.1 Design & Motivation
-Motivated by Cases 1–3, where TF-IDF and Semantic Search exhibited complementary failures, we implemented **Hybrid Search** (`src/improved_search.py`) using two standard fusion methods without tuning weights on the 10-query test set:
+Motivated by Cases 1–3, where TF-IDF and Semantic Search exhibited complementary failures, I implemented **Hybrid Search** (`src/improved_search.py`) using two standard fusion methods without tuning weights on the 10-query test set:
 1. **Hybrid-RRF:** Reciprocal Rank Fusion ($k=60$), excluding zero-score TF-IDF documents so unmatched docs receive no lexical rank boost.
 2. **Hybrid-Linear:** Min-max normalized linear score fusion with a fixed equal prior $\alpha = 0.5$:
    $$\text{Score}(d) = 0.5 \cdot \tilde{s}_{\text{sem}}(d) + 0.5 \cdot \tilde{s}_{\text{tfidf}}(d)$$
