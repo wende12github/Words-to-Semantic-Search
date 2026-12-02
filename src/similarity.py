@@ -8,12 +8,25 @@ def cosine_similarity_helper(query_vec, doc_matrix) -> np.ndarray:
     Supports both SciPy sparse matrices (TF-IDF) and dense NumPy arrays
     (Sentence Transformers), returning 0.0 when either norm is zero.
     """
+    # # Dot product
+    # dot_product = sum(a * b for a, b in zip(vec1, vec2))
+
+    # # Magnitudes
+    # magnitude1 = math.sqrt(sum(a * a for a in vec1))
+    # magnitude2 = math.sqrt(sum(b * b for b in vec2))
+
+    # if magnitude1 == 0 or magnitude2 == 0:
+    #     return 0.0
+
+    # return dot_product / (magnitude1 * magnitude2)
+    
     if sparse.issparse(doc_matrix) or sparse.issparse(query_vec):
         q = query_vec if sparse.issparse(query_vec) else sparse.csr_matrix(query_vec)
         docs = doc_matrix if sparse.issparse(doc_matrix) else sparse.csr_matrix(doc_matrix)
 
         # Dot product: (1, D) @ (D, N) -> (1, N) -> (N,)
         dot_products = (q @ docs.T).toarray().ravel()
+        # dot_products = q.dot(docs.T).toarray().ravel()
 
         # Euclidean (L2) norms: sqrt(sum(x^2))
         q_norm = float(np.sqrt(q.multiply(q).sum()))
@@ -24,6 +37,7 @@ def cosine_similarity_helper(query_vec, doc_matrix) -> np.ndarray:
 
         # Dot product: sum_j (docs[i, j] * q[j]) for each document i
         dot_products = docs @ q
+        # dot_products = docs.dot(q)
 
         # Euclidean (L2) norms: sqrt(sum_j x_j^2)
         q_norm = float(np.sqrt(np.sum(q ** 2)))
